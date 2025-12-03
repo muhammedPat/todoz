@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: todoz
+  shell:
+    interactive:
+      enabled: true
+
+  datasource:
+    url: jdbc:h2:file:./data/todoz
+    username: sa
+    password: letmein
